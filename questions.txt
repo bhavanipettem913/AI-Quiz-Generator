@@ -1,0 +1,5 @@
+What is Python?|programming language
+What is AI?|artificial intelligence
+What is CPU?|central processing unit
+What is HTML?|markup language
+What is RAM?|memory
